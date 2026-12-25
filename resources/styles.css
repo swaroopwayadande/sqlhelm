@@ -1,0 +1,710 @@
+/* SQLHelm - dark cybersecurity theme
+ * Palette: bg #101216, sidebar #171B22, cards #1D232D, accent cyan #4DD8E6,
+ * success green #5EE08A, warning amber #FFBF47, error red #FF6B78.
+ */
+
+* {
+    -gtk-outline-radius: 4px;
+}
+
+window, .background {
+    background-color: #101216;
+    color: #E6E9EF;
+    font-family: "Cantarell", "Segoe UI", "Noto Sans", sans-serif;
+    font-size: 13px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Sidebar                                                             */
+/* ------------------------------------------------------------------ */
+.sidebar {
+    background-color: #171B22;
+    border-right: 1px solid #262D38;
+    min-width: 218px;
+    padding: 0;
+}
+
+.sidebar-header {
+    padding: 16px 14px 12px 14px;
+    border-bottom: 1px solid #262D38;
+}
+
+.sidebar-brand {
+    font-size: 17px;
+    font-weight: 800;
+    color: #4DD8E6;
+    letter-spacing: 0.4px;
+}
+
+.sidebar-tagline {
+    font-size: 10.5px;
+    color: #7B8798;
+    letter-spacing: 0.6px;
+}
+
+.sidebar-list {
+    background-color: transparent;
+    padding: 8px 8px;
+}
+
+.sidebar-list row {
+    padding: 0;
+    margin: 1px 0;
+    border-radius: 6px;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.sidebar-list row:hover {
+    background-color: #1E2530;
+}
+
+.sidebar-list row:selected {
+    background-color: #1B2E36;
+    border: 1px solid #2A5560;
+}
+
+.sidebar-list row:selected label {
+    color: #6FE6F2;
+    font-weight: 700;
+}
+
+.sidebar-row {
+    padding: 8px 10px;
+}
+
+.sidebar-row image {
+    color: #93A1B5;
+}
+
+.sidebar-list row:selected image {
+    color: #4DD8E6;
+}
+
+.sidebar-row label {
+    color: #C3CCD9;
+    font-size: 12.5px;
+}
+
+.sidebar-footer {
+    padding: 8px 12px 10px 12px;
+    border-top: 1px solid #262D38;
+    color: #7B8798;
+    font-size: 10.5px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Top bar                                                             */
+/* ------------------------------------------------------------------ */
+.topbar {
+    background-color: #151920;
+    border-bottom: 1px solid #262D38;
+    padding: 10px 18px;
+}
+
+.topbar-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #E6E9EF;
+}
+
+.topbar-subtitle {
+    font-size: 11.5px;
+    color: #8C99AC;
+}
+
+/* ------------------------------------------------------------------ */
+/* Status bar                                                          */
+/* ------------------------------------------------------------------ */
+.statusbar {
+    background-color: #151920;
+    border-top: 1px solid #262D38;
+    padding: 5px 14px;
+    font-size: 11px;
+    color: #93A1B5;
+}
+
+.statusbar label {
+    font-size: 11px;
+    color: #93A1B5;
+}
+
+.status-ok {
+    color: #5EE08A;
+    font-weight: 600;
+}
+
+.status-warn {
+    color: #FFBF47;
+    font-weight: 600;
+}
+
+.status-bad {
+    color: #FF6B78;
+    font-weight: 600;
+}
+
+/* ------------------------------------------------------------------ */
+/* Notification toast                                                  */
+/* ------------------------------------------------------------------ */
+.notify-frame {
+    padding: 8px 16px 0 16px;
+    background-color: transparent;
+}
+
+.notify-label {
+    border-radius: 6px;
+    padding: 9px 14px;
+    font-weight: 600;
+    border: 1px solid #2A313D;
+    background-color: #1D232D;
+    color: #E6E9EF;
+}
+
+.notify-label.info {
+    background-color: #16283A;
+    border-color: #2B5378;
+    color: #9CD4FF;
+}
+
+.notify-label.success {
+    background-color: #143326;
+    border-color: #266246;
+    color: #7DEBA2;
+}
+
+.notify-label.warning {
+    background-color: #3A2F15;
+    border-color: #6B5621;
+    color: #FFD27A;
+}
+
+.notify-label.error {
+    background-color: #3A1A1E;
+    border-color: #6E2C34;
+    color: #FF949E;
+}
+
+/* ------------------------------------------------------------------ */
+/* Page structure                                                      */
+/* ------------------------------------------------------------------ */
+.page {
+    background-color: #101216;
+}
+
+.page-content {
+    padding: 18px 20px 24px 20px;
+}
+
+.page-header {
+    padding: 0 0 6px 0;
+}
+
+.page-title {
+    font-size: 21px;
+    font-weight: 800;
+    color: #F2F5F9;
+}
+
+.section-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #DCE4EF;
+}
+
+.card-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #DCE4EF;
+}
+
+.card {
+    background-color: #1D232D;
+    border: 1px solid #2A313D;
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.card-subtle {
+    background-color: #181D26;
+    border: 1px solid #262D38;
+    border-radius: 8px;
+    padding: 12px 14px;
+}
+
+.muted {
+    color: #8C99AC;
+    font-size: 12px;
+}
+
+.dim {
+    color: #6F7C8E;
+    font-size: 11.5px;
+}
+
+.mono {
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", "Consolas", "Liberation Mono", monospace;
+    font-size: 12px;
+}
+
+.field-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #9FB0C6;
+}
+
+.error-text {
+    color: #FF6B78;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.warning-text {
+    color: #FFBF47;
+    font-size: 12px;
+}
+
+.success-text {
+    color: #5EE08A;
+    font-size: 12px;
+}
+
+.accent-text {
+    color: #4DD8E6;
+}
+
+/* ------------------------------------------------------------------ */
+/* Buttons                                                             */
+/* ------------------------------------------------------------------ */
+button {
+    background-image: none;
+    background-color: #232A35;
+    color: #E6E9EF;
+    border: 1px solid #333C4A;
+    border-radius: 6px;
+    padding: 6px 12px;
+    box-shadow: none;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+    transition: none;
+}
+
+button:hover {
+    background-color: #2B3441;
+    border-color: #445063;
+}
+
+button:active, button:checked {
+    background-color: #2E3A48;
+    border-color: #4DD8E6;
+}
+
+button:disabled {
+    background-color: #1A1F27;
+    color: #5C6879;
+    border-color: #262D38;
+}
+
+button.btn-primary {
+    background-color: #1E6E7A;
+    border-color: #2A94A4;
+    color: #F2FDFF;
+    font-weight: 700;
+}
+
+button.btn-primary:hover {
+    background-color: #248292;
+    border-color: #4DD8E6;
+}
+
+button.btn-primary:disabled {
+    background-color: #1A3439;
+    border-color: #21444B;
+    color: #5F8B92;
+}
+
+button.btn-danger {
+    background-color: #6B2029;
+    border-color: #9A3040;
+    color: #FFE3E6;
+    font-weight: 700;
+}
+
+button.btn-danger:hover {
+    background-color: #822733;
+    border-color: #FF6B78;
+}
+
+button.btn-danger:disabled {
+    background-color: #331A1E;
+    border-color: #442428;
+    color: #8A6066;
+}
+
+button.btn-ghost {
+    background-color: transparent;
+    border-color: #2E3744;
+    color: #B9C5D6;
+}
+
+button.btn-ghost:hover {
+    background-color: #1F2732;
+    border-color: #4DD8E6;
+}
+
+button.btn-small {
+    padding: 3px 8px;
+    font-size: 11.5px;
+}
+
+button.link-button {
+    background-color: transparent;
+    border: none;
+    padding: 2px 4px;
+    color: #4DD8E6;
+}
+
+/* ------------------------------------------------------------------ */
+/* Inputs                                                              */
+/* ------------------------------------------------------------------ */
+entry, textview text, spinbutton, combobox button {
+    background-color: #12161C;
+    color: #E6E9EF;
+    border: 1px solid #2C3542;
+    border-radius: 6px;
+    box-shadow: none;
+    caret-color: #4DD8E6;
+}
+
+entry {
+    padding: 6px 9px;
+    min-height: 20px;
+}
+
+entry:focus, textview:focus, spinbutton:focus, combobox button:focus {
+    border-color: #4DD8E6;
+    box-shadow: 0 0 0 1px rgba(77, 216, 230, 0.25);
+}
+
+entry:disabled, textview:disabled {
+    color: #6B7788;
+    background-color: #151920;
+}
+
+entry selection, textview selection {
+    background-color: #24505B;
+    color: #FFFFFF;
+}
+
+textview text {
+    background-color: #12161C;
+}
+
+text-view.mono {
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", "Consolas", "Liberation Mono", monospace;
+    font-size: 12px;
+}
+
+.output-view text {
+    background-color: #0C0F13;
+    color: #D8E1EC;
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", "Consolas", "Liberation Mono", monospace;
+    font-size: 12px;
+}
+
+.command-preview {
+    background-color: #0C0F13;
+    border: 1px solid #26303C;
+    border-radius: 6px;
+    padding: 10px 12px;
+    color: #FFD479;
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", "Consolas", "Liberation Mono", monospace;
+    font-size: 12px;
+}
+
+checkbutton, radiobutton {
+    color: #D3DBE7;
+    padding: 2px 0;
+}
+
+checkbutton check, radiobutton radio {
+    background-color: #12161C;
+    border: 1px solid #3A4554;
+    -gtk-icon-shadow: none;
+    box-shadow: none;
+}
+
+checkbutton check:checked, radiobutton radio:checked {
+    background-color: #1E7C8A;
+    border-color: #4DD8E6;
+    color: #FFFFFF;
+}
+
+checkbutton:disabled, radiobutton:disabled {
+    color: #667283;
+}
+
+/* ------------------------------------------------------------------ */
+/* Scrolled windows and trees                                          */
+/* ------------------------------------------------------------------ */
+scrolledwindow {
+    background-color: transparent;
+}
+
+scrolledwindow viewport {
+    background-color: transparent;
+}
+
+.tree-scrolled {
+    border: 1px solid #2A313D;
+    border-radius: 8px;
+    background-color: #151A21;
+}
+
+treeview.view {
+    background-color: #151A21;
+    color: #DCE4EF;
+    border-color: #232B36;
+}
+
+treeview.view:selected {
+    background-color: #1D3A44;
+    color: #FFFFFF;
+}
+
+treeview.view:hover {
+    background-color: #1C232D;
+}
+
+treeview.view header button {
+    background-color: #1B212B;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #2A313D;
+    border-right: 1px solid #242C37;
+    padding: 7px 9px;
+    color: #9FB0C6;
+    font-weight: 700;
+    font-size: 11.5px;
+}
+
+treeview.view header button:hover {
+    background-color: #232C38;
+}
+
+treeview.view:selected:focus {
+    outline: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Notebooks                                                           */
+/* ------------------------------------------------------------------ */
+notebook {
+    background-color: transparent;
+}
+
+notebook header {
+    background-color: transparent;
+    border-bottom: 1px solid #262D38;
+}
+
+notebook tab {
+    background-color: transparent;
+    padding: 7px 14px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #8C99AC;
+}
+
+notebook tab:hover {
+    color: #DCE4EF;
+}
+
+notebook tab:checked {
+    color: #4DD8E6;
+    border-bottom: 2px solid #4DD8E6;
+}
+
+notebook stack {
+    background-color: transparent;
+}
+
+/* ------------------------------------------------------------------ */
+/* Badges and chips                                                    */
+/* ------------------------------------------------------------------ */
+.badge {
+    border-radius: 9px;
+    padding: 2px 9px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    background-color: #2A313D;
+    color: #C3CCD9;
+    border: 1px solid transparent;
+}
+
+.badge.info {
+    background-color: #182B40;
+    color: #8CCBFF;
+    border-color: #294B6E;
+}
+
+.badge.success {
+    background-color: #153427;
+    color: #6FE89B;
+    border-color: #245A41;
+}
+
+.badge.warning {
+    background-color: #3B3016;
+    color: #FFCA63;
+    border-color: #69541F;
+}
+
+.badge.error {
+    background-color: #3C1B20;
+    color: #FF8792;
+    border-color: #6D2D35;
+}
+
+.badge.neutral {
+    background-color: #262E39;
+    color: #B9C5D6;
+    border-color: #343E4D;
+}
+
+.badge.accent {
+    background-color: #12343A;
+    color: #6FE6F2;
+    border-color: #23606A;
+}
+
+.badge.danger {
+    background-color: #3C1B20;
+    color: #FF8792;
+    border-color: #6D2D35;
+}
+
+/* ------------------------------------------------------------------ */
+/* Dashboard stat tiles                                                */
+/* ------------------------------------------------------------------ */
+.stat-tile {
+    background-color: #1D232D;
+    border: 1px solid #2A313D;
+    border-radius: 8px;
+    padding: 12px 14px;
+    min-width: 120px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 800;
+    color: #4DD8E6;
+}
+
+.stat-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #8C99AC;
+    letter-spacing: 0.5px;
+}
+
+.stat-tile.warn .stat-value { color: #FFBF47; }
+.stat-tile.ok .stat-value { color: #5EE08A; }
+.stat-tile.bad .stat-value { color: #FF6B78; }
+
+/* ------------------------------------------------------------------ */
+/* Danger / authorization callouts                                     */
+/* ------------------------------------------------------------------ */
+.callout {
+    border-radius: 6px;
+    padding: 9px 12px;
+    border: 1px solid #2A313D;
+    background-color: #181E27;
+    color: #C3CCD9;
+    font-size: 12px;
+}
+
+.callout.warning {
+    background-color: #2E2612;
+    border-color: #5C4A1C;
+    color: #FFD27A;
+}
+
+.callout.danger {
+    background-color: #2E1519;
+    border-color: #5C262D;
+    color: #FFA0A9;
+}
+
+.callout.info {
+    background-color: #142433;
+    border-color: #274866;
+    color: #9CD4FF;
+}
+
+.callout.success {
+    background-color: #122C20;
+    border-color: #22523A;
+    color: #8CEBAA;
+}
+
+.flag-row-danger {
+    background-color: #22161A;
+    border-left: 3px solid #FF6B78;
+}
+
+.flag-row-enabled {
+    background-color: #16232B;
+}
+
+/* ------------------------------------------------------------------ */
+/* Menus, popovers, tooltips                                           */
+/* ------------------------------------------------------------------ */
+menu, .menu, popover {
+    background-color: #1B212B;
+    color: #E6E9EF;
+    border: 1px solid #333D4C;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+menuitem {
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+menuitem:hover {
+    background-color: #26313F;
+}
+
+tooltip {
+    background-color: #0B0E12;
+    border: 1px solid #3A4554;
+    border-radius: 5px;
+}
+
+tooltip label {
+    color: #E6E9EF;
+    font-size: 12px;
+}
+
+separator {
+    background-color: #262D38;
+    min-height: 1px;
+}
+
+progressbar trough {
+    background-color: #12161C;
+    border-radius: 4px;
+    min-height: 6px;
+}
+
+progressbar progress {
+    background-color: #2A94A4;
+    border-radius: 4px;
+    min-height: 6px;
+}
+
+/* Keep the UI calm: no animations. */
+revealer { transition: none; }

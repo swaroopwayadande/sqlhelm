@@ -1,0 +1,6 @@
+[18:10:01] [INFO] testing connection to the target URL
+[18:10:02] [INFO] GET parameter 'search' appears to be 'AND boolean-based blind - WHERE or HAVING clause' injectable
+[18:10:03] [INFO] testing 'MySQL time-based blind'
+[18:10:04] [WARNING] POST parameter 'ignored' does not seem to be injectable
+[18:10:05] [CRITICAL] all tested parameters do not appear to be injectable. Try to increase values for '--level'/'--risk' options if you wish to perform more tests.
+[*] ending @ 18:10:05 /2026-12-25/
