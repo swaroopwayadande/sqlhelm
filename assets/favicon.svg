@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SQLHelm">
+  <rect width="64" height="64" rx="14" fill="#101216"/>
+  <path d="M32 5 54 13v16c0 13.5-8.6 23.3-22 28.8C18.6 52.3 10 42.5 10 29V13L32 5Z" fill="#171B22" stroke="#4DD8E6" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="32" cy="30" r="8.2" fill="#101216" stroke="#4DD8E6" stroke-width="3"/>
+  <circle cx="32" cy="30" r="2.6" fill="#4DD8E6"/>
+  <path d="M32 14v5M32 41v5M16 30h5M43 30h5M20.7 18.7l3.5 3.5M39.8 37.8l3.5 3.5M43.3 18.7l-3.5 3.5M24.2 37.8l-3.5 3.5" fill="none" stroke="#4DD8E6" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
